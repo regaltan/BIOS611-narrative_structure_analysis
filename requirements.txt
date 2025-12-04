@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+phate
+scprep
+graphtools
+tqdm
+matplotlib
+seaborn
+plotly
+jupyterlab
+ipykernel
+nbconvert

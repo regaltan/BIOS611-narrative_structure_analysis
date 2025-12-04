@@ -1,0 +1,2 @@
+iter = 3000
+perplexity = 75
